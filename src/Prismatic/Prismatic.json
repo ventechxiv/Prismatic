@@ -1,0 +1,10 @@
+{
+  "Author": "ventechxiv",
+  "Name": "Prismatic",
+  "Punchline": "Living, animated paint for Prismatic-ready mods.",
+  "Description": "Animates materials that carry a Prismatic signature (built for Prismatic-ready mods) with colours that flow continuously while staying fully lit by the game. Glow channels and lights can follow the in-game day and night. TESTING BUILD.\n\nWorks on your own mount and, if you opt in, on other players' mounts that your sync service already shows you. Without Prismatic, people see the same mod with its colours standing still. Client-side only: Prismatic sends and receives nothing.\n\nCommands:\n/prismatic - open the window\n/prismatic on|off - master switch",
+  "Changelog": "First release (testing): animated paint for Prismatic-ready mods on your own mount and, opt-in, on synced players' mounts; day/night glow and lights; diagnostics tab.",
+  "ApplicableVersion": "any",
+  "Tags": [ "animated", "mount", "material", "cosmetic", "penumbra" ],
+  "AcceptsFeedback": true
+}

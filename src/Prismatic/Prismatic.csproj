@@ -1,0 +1,14 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <AssemblyName>Prismatic</AssemblyName>
+    <RootNamespace>Prismatic</RootNamespace>
+    <Description>Animated material framework: brings signed, Prismatic-ready materials to life.</Description>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The core is plain C# shared with the mod builder and the self-test, so all three run the same code. -->
+    <Compile Include="..\Prismatic.Core\*.cs" LinkBase="Core" />
+  </ItemGroup>
+</Project>
